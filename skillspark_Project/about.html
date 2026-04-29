@@ -1,0 +1,177 @@
+<!DOCTYPE html>  
+<html lang="en">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<title>About Us - Skill Spark</title>  
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">  
+<style>  
+    :root { 
+        --bg: #051622; 
+        --accent: #1ba098; 
+        --gold: #deb992; 
+        --card-bg: #0b2c3d;
+    }
+
+    body { 
+        margin:0; 
+        font-family: 'Poppins', sans-serif; 
+        background: var(--bg); 
+        color: white; 
+        line-height: 1.6;
+    }  
+
+    /* Navbar styling */
+    nav { 
+        display:flex; 
+        justify-content:space-between; 
+        padding:20px 50px; 
+        align-items:center; 
+        background: rgba(27,160,152,0.1); 
+        backdrop-filter: blur(10px);
+    }  
+    nav h2 { color: var(--accent); margin:0; letter-spacing: 2px; }
+    nav ul { display:flex; gap:25px; list-style:none; margin:0; }
+    nav ul li a { color:white; text-decoration:none; font-weight:500; transition: 0.3s; }
+    nav ul li a:hover { color: var(--accent); }
+
+    /* Hero section for About */
+    .about-hero {
+        padding: 100px 50px;
+        text-align: center;
+        background: linear-gradient(to bottom, rgba(27,160,152,0.15), var(--bg));
+    }
+    .about-hero h1 { font-size: 50px; margin-bottom: 10px; }
+    .about-hero span { color: var(--accent); }
+    .about-hero p { max-width: 700px; margin: 0 auto; color: #ccc; }
+
+    /* Mission & Vision Cards */
+    .info-section {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        padding: 50px;
+        flex-wrap: wrap;
+    }
+    .info-card {
+        background: var(--card-bg);
+        padding: 40px;
+        border-radius: 25px;
+        width: 350px;
+        border: 1px solid rgba(255,255,255,0.05);
+        transition: 0.4s;
+        text-align: left;
+    }
+    .info-card:hover { transform: translateY(-10px); border-color: var(--accent); }
+    .info-card h3 { color: var(--gold); font-size: 24px; margin-bottom: 15px; }
+
+    /* Team Section */
+    .team-section { padding: 80px 50px; text-align: center; }
+    .team-grid {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        margin-top: 50px;
+        flex-wrap: wrap;
+    }
+    .member-card {
+        background: var(--card-bg);
+        padding: 40px 20px;
+        border-radius: 25px;
+        width: 220px;
+        border-bottom: 5px solid var(--accent);
+        transition: 0.3s;
+    }
+    .member-card:hover { background: #133a4d; }
+    
+    .member-icon {
+        font-size: 50px;
+        margin-bottom: 15px;
+        display: block;
+    }
+
+    .member-card h4 { margin: 10px 0 5px; font-size: 22px; color: white; }
+    .member-card p { color: var(--gold); font-size: 14px; font-weight: bold; }
+
+    /* Stats Section */
+    .stats {
+        display: flex;
+        justify-content: space-around;
+        padding: 60px;
+        background: rgba(27,160,152,0.05);
+        margin: 50px;
+        border-radius: 30px;
+        text-align: center;
+    }
+    .stat-item h2 { color: var(--accent); font-size: 45px; margin: 0; }
+    .stat-item p { color: var(--gold); font-weight: bold; margin: 5px 0 0; }
+
+    footer { text-align: center; padding: 40px; color: #666; font-size: 14px; }
+</style>  
+</head>  
+<body>  
+
+    <nav>  
+        <h2>SKILL SPARK</h2>  
+        <ul>  
+            <li><a href="index.html">Home</a></li>  
+            <li><a href="jobs.html">Jobs</a></li>  
+            <li><a href="about.html">About</a></li>  
+            <li><a href="contact.html">Contact</a></li>  
+        </ul>  
+    </nav>  
+
+    <div class="about-hero">
+        <h1>Building the <span>Future of Work</span></h1>
+        <p>Skill Spark is more than just a job portal. We are a community dedicated to helping professionals find their true potential and connecting them with world-class opportunities.</p>
+    </div>
+
+    <div class="info-section">
+        <div class="info-card">
+            <h3>Our Mission</h3>
+            <p>To empower every individual with the right skills and provide a transparent platform to showcase their talent to the global market.</p>
+        </div>
+        <div class="info-card">
+            <h3>Our Vision</h3>
+            <p>To create a world where talent knows no boundaries, and every "Spark" finds its perfect workplace to shine.</p>
+        </div>
+    </div>
+
+    <div class="stats">
+        <div class="stat-item"><h2>10k+</h2><p>Active Users</p></div>
+        <div class="stat-item"><h2>500+</h2><p>Top Companies</p></div>
+        <div class="stat-item"><h2>2k+</h2><p>Successful Hires</p></div>
+    </div>
+
+    <div class="team-section">
+        <h2>Meet Our <span>Core Team</span></h2>
+        <div class="team-grid">
+            <div class="member-card">
+                <span class="member-icon">👩‍💼</span>
+                <h4>Darshini</h4>
+                <p>Founder & CEO</p>
+            </div>
+            <div class="member-card">
+                <span class="member-icon">⚙️</span>
+                <h4>Karthiga</h4>
+                <p>Operations Lead</p>
+            </div>
+            <div class="member-card">
+                <span class="member-icon">💻</span>
+                <h4>Kavitha</h4>
+                <p>Technology Lead</p>
+            </div>
+            <div class="member-card">
+                <span class="member-icon">📈</span>
+                <h4>Nivedha</h4>
+                <p>Marketing Head</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 Skill Spark. Designed with ❤️ by Karthiga & Team.
+    </footer>
+
+</body>  
+</html>

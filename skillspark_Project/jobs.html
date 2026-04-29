@@ -1,0 +1,173 @@
+<!DOCTYPE html>  
+<html lang="en">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<title>Skill Spark - Explore Jobs</title>  
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">  
+<style>  
+    :root { 
+        --bg: #051622; 
+        --accent: #1ba098; 
+        --gold: #deb992; 
+        --card-bg: #0b2c3d;
+        --grad: linear-gradient(45deg, #1ba098, #deb992);
+    }
+
+    body { margin:0; font-family:'Poppins', sans-serif; background: var(--bg); color: white; }  
+    
+    /* Navbar */
+    nav { display:flex; justify-content:space-between; padding:20px 50px; align-items:center; background: rgba(0,0,0,0.5); backdrop-filter: blur(10px); }  
+    nav h2 { color: var(--accent); letter-spacing: 2px; }  
+    nav ul { display:flex; gap:25px; list-style:none; }  
+    nav ul li a { color: white; text-decoration: none; font-weight: 500; }
+
+    /* Header Section */
+    .header { text-align: center; padding: 60px 20px; background: linear-gradient(to bottom, rgba(27,160,152,0.1), transparent); }
+    .header h1 { font-size: 40px; margin-bottom: 10px; }
+    .header span { color: var(--accent); }
+
+    /* Search & Filter Bar */
+    .filter-bar { display: flex; justify-content: center; gap: 15px; margin-bottom: 40px; }
+    .filter-bar input { padding: 12px 20px; border-radius: 25px; border: 1px solid var(--accent); background: transparent; color: white; width: 300px; }
+
+    /* Jobs Grid */
+    .jobs-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; padding: 0 60px 60px 60px; }
+    
+    .job-card { 
+        background: var(--card-bg); 
+        padding: 30px; 
+        border-radius: 25px; 
+        border: 1px solid rgba(255,255,255,0.05);
+        transition: 0.4s;
+        position: relative;
+        overflow: hidden;
+    }
+    .job-card:hover { transform: translateY(-10px); border-color: var(--accent); box-shadow: 0 10px 30px rgba(27,160,152,0.2); }
+    
+    .job-card::before { content: ""; position: absolute; top: 0; left: 0; width: 5px; height: 100%; background: var(--grad); }
+
+    .job-card h3 { margin-top: 0; color: var(--gold); }
+    .company { font-size: 14px; color: var(--accent); font-weight: bold; margin-bottom: 15px; display: block; }
+    .details { font-size: 13px; color: #ccc; margin-bottom: 20px; display: flex; gap: 15px; }
+    
+    .salary { color: #4ade80; font-weight: bold; }
+
+    .apply-now { 
+        width: 100%; 
+        padding: 12px; 
+        border-radius: 15px; 
+        border: none; 
+        background: var(--grad); 
+        color: #051622; 
+        font-weight: bold; 
+        cursor: pointer; 
+        transition: 0.3s;
+    }
+    .apply-now:hover { opacity: 0.9; transform: scale(1.02); }
+
+    footer { text-align: center; padding: 40px; color: #666; font-size: 14px; }
+</style>  
+</head>  
+<body>  
+
+    <nav>  
+        <h2>SKILL SPARK</h2>  
+        <ul>  
+            <li><a href="index.html">Home</a></li>  
+            <li><a href="jobs.html">Jobs</a></li>  
+            <li><a href="about.html">About</a></li>  
+            <li><a href="contact.html">Contact</a></li>  
+        </ul>  
+    </nav>  
+
+    <div class="header">
+        <h1>Explore <span>Latest Jobs</span></h1>
+        <p>Find the perfect role that matches your skills.</p>
+    </div>
+
+    <div class="filter-bar">
+        <input type="text" placeholder="Search by job title or company...">
+        <button style="padding: 10px 25px; border-radius: 25px; border: none; background: var(--accent); color: white; cursor: pointer;">Search</button>
+    </div>
+
+    <div class="jobs-container">
+        <div class="job-card">
+            <span class="company">Google</span>
+            <h3>Senior Web Designer</h3>
+            <div class="details">
+                <span>📍 Bangalore</span>
+                <span>🕒 Full-time</span>
+            </div>
+            <p style="font-size: 13px; color: #aaa;">Build next-gen user interfaces for global users.</p>
+            <p class="salary">₹12L - ₹18L / year</p>
+            <a href="apply.html"><button class="apply-now">Apply Now</button></a>
+        </div>
+
+        <div class="job-card">
+            <span class="company">Adobe</span>
+            <h3>Video Editor</h3>
+            <div class="details">
+                <span>📍 Remote</span>
+                <span>🕒 Part-time</span>
+            </div>
+            <p style="font-size: 13px; color: #aaa;">Create stunning visual stories and marketing ads.</p>
+            <p class="salary">₹6L - ₹10L / year</p>
+            <a href="apply.html"><button class="apply-now">Apply Now</button></a>
+        </div>
+
+        <div class="job-card">
+            <span class="company">Meta</span>
+            <h3>Graphic Designer</h3>
+            <div class="details">
+                <span>📍 Mumbai</span>
+                <span>🕒 Full-time</span>
+            </div>
+            <p style="font-size: 13px; color: #aaa;">Design icons and graphics for the Metaverse.</p>
+            <p class="salary">₹9L - ₹14L / year</p>
+            <a href="apply.html"><button class="apply-now">Apply Now</button></a>
+        </div>
+
+        <div class="job-card">
+            <span class="company">Amazon</span>
+            <h3>Content Writer</h3>
+            <div class="details">
+                <span>📍 Hyderabad</span>
+                <span>🕒 Contract</span>
+            </div>
+            <p style="font-size: 13px; color: #aaa;">Write engaging product descriptions and blogs.</p>
+            <p class="salary">₹4L - ₹7L / year</p>
+            <a href="apply.html"><button class="apply-now">Apply Now</button></a>
+        </div>
+
+        <div class="job-card">
+            <span class="company">Zomato</span>
+            <h3>UI/UX Developer</h3>
+            <div class="details">
+                <span>📍 Gurgaon</span>
+                <span>🕒 Full-time</span>
+            </div>
+            <p style="font-size: 13px; color: #aaa;">Enhance food ordering experience with smooth UI.</p>
+            <p class="salary">₹8L - ₹13L / year</p>
+            <a href="apply.html"><button class="apply-now">Apply Now</button></a>
+        </div>
+
+        <div class="job-card">
+            <span class="company">Skill Spark</span>
+            <h3>Operations Intern</h3>
+            <div class="details">
+                <span>📍 Pondicherry</span>
+                <span>🕒 Internship</span>
+            </div>
+            <p style="font-size: 13px; color: #aaa;">Assist our core team in daily platform operations.</p>
+            <p class="salary">Stipend: ₹15k / month</p>
+            <a href="apply.html"><button class="apply-now">Apply Now</button></a>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 Skill Spark. Designed with ❤️ by Karthiga & Team.
+    </footer>
+
+</body>  
+</html>
